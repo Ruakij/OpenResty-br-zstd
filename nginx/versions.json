@@ -1,5 +1,5 @@
 {
-  "nginx": "1.31.10",
+  "nginx": "1.31.11",
   "variants": [
     "alpine",
     "alpine-slim"
